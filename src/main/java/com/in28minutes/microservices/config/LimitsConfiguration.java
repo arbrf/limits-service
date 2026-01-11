@@ -8,6 +8,7 @@ import org.springframework.context.annotation.Configuration;
 @Data
 @Configuration
 public class LimitsConfiguration {
+
     private int minimum;
     private int maximum;
 }
